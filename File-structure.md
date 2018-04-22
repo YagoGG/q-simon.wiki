@@ -1,7 +1,7 @@
 | File name | Description |
 | --------- | ----------- |
 | `collapse.m` | Collapses a state vector, using pseudo-random number generation |
-| `hadamardn.m` | Generates a *Hadamard to the n* matrix. Better use the native `hadamard()` function (see [[this comparison | Hadamard-performance-comparison ]]) |
+| `hadamardn.m` | Generates a *Hadamard to the n* matrix. Better use the native `hadamard()` function (see [this comparison](../Hadamard-performance-comparison)) |
 | `kernel.m` | Find both the nullspace (AKA kernel) and the range of a matrix in *GF(2)* (binary coefficients) |
 | `routine.m` | Finds a random value *y* such that *y · s = 0 (mod 2)* |
 | `sinFuncGen.m` | Create tables of truth for functions compatible with Simon's problem |
